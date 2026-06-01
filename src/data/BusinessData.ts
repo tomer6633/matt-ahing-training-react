@@ -1,0 +1,25 @@
+export const business = {
+  name: "Matt Ahing Personal Training",
+  tagline: "Train Smarter. Move Better. Feel Stronger.",
+  subtagline: "London's trusted personal trainer for 9+ years. Specializing in strength, mobility, and Fascial Stretch Therapy to help you move without pain and perform at your best.",
+  phone: "NOT FOUND",
+  phoneDisplay: "📞 Book via Instagram",
+  city: "London, ON",
+  address: "The Rep Room · London, ON (Studio & In-Home Available)",
+  instagram: "https://instagram.com/mattahing_personaltraining",
+  facebook: "https://facebook.com/MattAhingPT",
+  hours: "Mon–Fri: 6am–8pm · Sat: 8am–2pm",
+  rating: "5.0",
+  reviewCount: "30+",
+  services: [
+    { id: "personal-training", name: "1-on-1 Personal Training", description: "Fully customized training sessions built around your goals. Whether you want to lose weight, gain strength or move without pain — Matt designs a plan that actually fits your life.", image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80", price: "Contact for Rates" },
+    { id: "fascial-stretch-therapy", name: "Fascial Stretch Therapy (FST)", description: "A pain-free assisted stretching technique that improves mobility, reduces stiffness and helps with chronic pain. Perfect if training feels impossible because of tight joints or injuries.", image: "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80", price: "Contact for Rates" },
+    { id: "group-fitness", name: "Group Fitness Classes", description: "High energy group sessions at The Rep Room. Monday and Tuesday mornings. A great option if you want to train in a motivated community without paying private PT rates.", image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80", price: "Drop-In Available" },
+    { id: "couples-training", name: "Couples Training", description: "Train together and stay accountable together. Matt coaches couples in a focused, fun environment — half the awkwardness of a public gym, twice the results.", image: "https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=800&q=80", price: "From $93/session" },
+  ],
+  reviews: [
+    { name: "Sarah K.", text: "Matt has been my trainer for over two years and the results speak for themselves. He is knowledgeable, encouraging and actually adapts the program to what my body needs that day.", rating: 5 },
+    { name: "David L.", text: "I came to Matt with chronic back pain and left every session feeling better than when I walked in. The FST work alone has been a game changer for me.", rating: 5 },
+    { name: "Jessica T.", text: "Booked the couples sessions with my partner and it has been one of the best decisions we have made. Matt keeps it fun and the accountability is unreal.", rating: 5 },
+  ],
+}
